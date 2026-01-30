@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Confirmação de Presença</title>
+
+<style>
+body {
+  font-family: Georgia, serif;
+  background: #f7f2f4;
+  text-align: center;
+  padding: 40px;
+}
+
+.card {
+  max-width: 520px;
+  margin: auto;
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+h1 {
+  color: #7b2c3b;
+  font-size: 36px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.confirmar {
+  background: #7b2c3b;
+  color: white;
+}
+
+.confirmar:hover {
+  background: #5f1f2c;
+}
+
+.nao-vou {
+  background: #e5d6d9;
+  color: #7b2c3b;
+}
+
+.nao-vou:hover {
+  background: #d6c2c7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Sergio & Ketlen</h1>
+
+  <p>07 de março de 2026</p>
+
+  <h2>Confirme sua presença</h2>
+
+  <form action="https://formsubmit.co/sergioeduardosp@gmail.com" method="POST">
+
+    <input type="text" name="Nome" placeholder="Digite seu nome" required>
+
+    <input type="hidden" name="Resposta" value="Confirmou presença" id="resposta">
+
+    <button type="submit" class="confirmar"
+      onclick="document.getElementById('resposta').value='Confirmou presença'">
+      💖 Confirmo minha presença
+    </button>
+
+    <button type="submit" class="nao-vou"
+      onclick="document.getElementById('resposta').value='Não poderá comparecer'">
+      😢 Poxa, não irei conseguir ir
+    </button>
+
+  </form>
+</div>
+
+</body>
+</html>
